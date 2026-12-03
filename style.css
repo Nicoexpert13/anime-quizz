@@ -1,0 +1,51 @@
+body {
+    font-family: 'Trebuchet MS', sans-serif;
+    background: linear-gradient(135deg, #1a1a40, #4c1d95);
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+h1 {
+    font-size: 3rem;
+    color: #ff69b4;
+    text-shadow: 0 0 10px #ff69b4;
+}
+
+h2 {
+    color: #87cefa;
+}
+
+h3 {
+    color: #ffffff;
+}
+
+input {
+    padding: 12px;
+    width: 250px;
+    border: 2px solid #ff69b4;
+    border-radius: 10px;
+    margin: 10px;
+    font-size: 16px;
+}
+
+button {
+    padding: 12px 20px;
+    background: #ff69b4;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ff1493;
+    transform: scale(1.05);
+}
+
+#resultado {
+    margin-top: 20px;
+    color: #ffd700;
+}
